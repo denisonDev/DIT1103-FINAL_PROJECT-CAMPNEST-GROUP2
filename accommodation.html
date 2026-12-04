@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic page settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore student accommodation options in Freetown, Sierra Leone.">
+
+    <title>Find Accommodation | CampNest</title>
+
+
+    <!-- Website fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+    <!-- Website styling -->
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <!-- JavaScript files -->
+    <script src="js/properties.js" defer></script>
+    <script src="js/script.js" defer></script>
+
+</head>
+
+
+<body>
+
+    <!-- ================= HEADER / NAVIGATION ================= -->
+
+    <header class="site-header">
+
+        <!-- CampNest logo -->
+        <a class="brand" href="index.html">
+            <span class="brand-mark">C</span>
+            <span>Camp<span>Nest</span></span>
+        </a>
+
+
+        <!-- Mobile menu button -->
+        <button class="menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false">
+            ☰
+        </button>
+
+
+        <!-- Navigation links -->
+        <nav class="main-nav">
+
+            <a href="index.html">Home</a>
+
+            <a href="accommodation.html">
+                Find Accommodation
+            </a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="inner-page">
+
+
+        <!-- PAGE INTRODUCTION -->
+
+        <section class="page-intro">
+
+            <p class="eyebrow">
+                EXPLORE YOUR OPTIONS
+            </p>
+
+            <h1>Find your student home</h1>
+
+            <p>
+                Browse available demo listings, compare locations
+                and open a property to see its details.
+            </p>
+
+        </section>
+
+
+
+        <!-- ================= SEARCH AND FILTER ================= -->
+
+        <div class="listing-toolbar">
+
+
+            <!-- Search by property name or area -->
+
+            <label>
+
+                Search property or area
+
+                <input
+                    id="listingSearch"
+                    type="search"
+                    placeholder="Search name, area or keyword"
+                >
+
+            </label>
+
+
+
+            <!-- Filter properties by area -->
+
+            <label>
+
+                Filter by area
+
+                <select id="areaFilter">
+
+                    <option value="">All areas</option>
+
+                    <option>Lumley</option>
+                    <option>Aberdeen</option>
+                    <option>Wilberforce</option>
+                    <option>Hill Station</option>
+                    <option>Congo Cross</option>
+                    <option>Brookfields</option>
+                    <option>Murray Town</option>
+                    <option>Wilkinson Road</option>
+                    <option>Tengbeh Town</option>
+                    <option>Kissy</option>
+
+                </select>
+
+            </label>
+
+
+
+            <!-- Number of properties -->
+
+            <span id="listingCount">
+                10 properties
+            </span>
+
+        </div>
+
+
+
+        <!-- ================= PROPERTY LISTINGS ================= -->
+
+        <!-- JavaScript automatically displays the 10 properties here -->
+
+        <div
+            class="property-grid listing-grid"
+            id="listingGrid">
+        </div>
+
+
+
+        <!-- Message displayed when no property matches -->
+
+        <p class="empty-state" id="listingEmpty" hidden>
+
+            No properties match your search.
+            Try another area or name.
+
+        </p>
+
+
+
+        <!-- Notice about demonstration listings -->
+
+        <p class="demo-note">
+
+            Property names, availability, descriptions and prices
+            in this student project are sample listing data for
+            demonstration. Confirm details directly with the
+            property owner before making arrangements.
+
+        </p>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+
+
+        <!-- Student support links -->
+
+        <div class="footer-column">
+
+            <h3>Student Support</h3>
+
+            <a href="contact.html">FAQs</a>
+            <a href="contact.html">Help Center</a>
+            <a href="contact.html">Safety Information</a>
+            <a href="contact.html">Terms &amp; Conditions</a>
+            <a href="contact.html">Privacy Policy</a>
+
+        </div>
+
+
+
+        <!-- Contact information -->
+
+        <div class="footer-column footer-contact">
+
+            <h3>Contact</h3>
+
+            <p>
+                <b>Phone</b><br>
+                <a href="tel:+23272114222">
+                    +232 72 114 222
+                </a>
+            </p>
+
+            <p>
+                <b>Email</b><br>
+                <a href="mailto:denisoncombey299@gmail.com">
+                    denisoncombey299@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <b>Address</b><br>
+                16a Die Lane, Freetown
+            </p>
+
+        </div>
+
+
+
+        <!-- Copyright -->
+
+        <p class="copyright">
+            © 2026 CampNest. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

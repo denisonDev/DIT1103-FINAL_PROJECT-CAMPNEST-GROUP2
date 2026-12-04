@@ -1,0 +1,35 @@
+/* Thank-you page (only used by thank-you.html) */
+
+.ty-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 90px clamp(20px, 5vw, 60px) 70px;
+
+    min-height: 55vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.ty-message {
+    text-align: center;
+    padding-top: 40px;
+}
+
+.ty-message h1 {
+    font: 800 clamp(28px, 4.5vw, 44px) Montserrat, sans-serif;
+    margin: 0 0 14px;
+}
+
+.ty-message p {
+    font-size: 20px;
+    color: #4f5d67;
+    margin: 0;
+}
+
+.ty-actions {
+    display: flex;
+    justify-content: flex-start;   /* bottom left */
+    margin-top: 80px;
+}

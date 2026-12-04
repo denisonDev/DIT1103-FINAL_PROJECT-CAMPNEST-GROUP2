@@ -1,0 +1,138 @@
+/* =========================================
+   ABOUT PAGE LAYOUT (only used by about.html)
+========================================= */
+
+.ab-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px clamp(20px, 5vw, 60px) 90px;
+}
+
+.ab-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.ab-heading h1 {
+    font: 800 clamp(28px, 4vw, 40px) Montserrat, sans-serif;
+    text-transform: uppercase;
+    margin: 0 0 8px;
+}
+
+.ab-heading p {
+    margin: 0;
+    font: 600 clamp(18px, 2.4vw, 24px) Montserrat, sans-serif;
+}
+
+.ab-section {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 50px;
+    align-items: center;
+    margin-bottom: 90px;
+}
+
+.ab-text h2 {
+    font: 800 34px Montserrat, sans-serif;
+    margin: 0 0 18px;
+}
+
+.ab-text p {
+    color: #4f5d67;
+    line-height: 1.85;
+    margin: 0 0 16px;
+}
+
+.ab-text ul {
+    margin: 0;
+    padding-left: 20px;
+    color: #4f5d67;
+    line-height: 1.85;
+}
+
+.ab-text li strong {
+    color: #102d45;
+}
+
+/* Single big image */
+.ab-photo {
+    height: 380px;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.ab-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Show the whole picture, no cropping */
+.ab-photo-full,
+.ab-photo-full img {
+    height: auto;
+}
+
+/* Three-image collage: two on top, one centred below */
+.ab-collage {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.ab-collage figure {
+    margin: 0;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.ab-collage figure:nth-child(1),
+.ab-collage figure:nth-child(2) {
+    grid-column: span 2;
+}
+
+.ab-collage figure:nth-child(3) {
+    grid-column: 2 / span 2;
+}
+
+.ab-collage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Why section: centred title, text left, image right */
+.ab-why-title {
+    text-align: center;
+    font: 800 34px Montserrat, sans-serif;
+    text-transform: uppercase;
+    margin: 0 0 40px;
+}
+
+.ab-why {
+    margin-bottom: 0;
+}
+
+@media (max-width: 800px) {
+
+    .ab-page {
+        padding: 45px 18px 65px;
+    }
+
+    .ab-section {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 60px;
+    }
+
+    .ab-photo {
+        height: 260px;
+    }
+
+    .ab-collage figure {
+        height: 130px;
+    }
+}

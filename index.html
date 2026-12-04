@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic page settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="CampNest helps students explore accommodation options in Freetown, Sierra Leone.">
+
+    <title>Home | CampNest</title>
+
+    <!-- Website fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Website styling -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript files -->
+    <script src="js/properties.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+
+
+<body class="home-page">
+
+    <!-- ================= HEADER / NAVIGATION ================= -->
+
+    <header class="site-header">
+
+        <!-- CampNest logo -->
+        <a class="brand" href="index.html">
+            <span class="brand-mark">C</span>
+            <span>Camp<span>Nest</span></span>
+        </a>
+
+        <!-- Mobile menu button -->
+        <button class="menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false">
+            ☰
+        </button>
+
+        <!-- Navigation links -->
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="accommodation.html">Find Accommodation</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="home-hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow light">
+                    YOUR STUDENT HOME STARTS HERE
+                </p>
+
+                <h1>Let’s find you a home.</h1>
+
+                <p class="hero-subtitle">
+                    Explore student accommodation in Freetown and find
+                    a place that feels right for your student journey.
+                </p>
+
+                <a class="button button-light" href="accommodation.html">
+                    Explore accommodation
+                </a>
+
+            </div>
+
+
+            <!-- Decorative house illustration -->
+
+            <div class="hero-visual">
+
+                <div class="hero-sun"></div>
+
+                <div class="hero-house">
+
+                    <div class="house-roof"></div>
+
+                    <div class="house-body">
+
+                        <div class="house-windows">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+
+                        <div class="house-door"></div>
+
+                    </div>
+
+                </div>
+
+                <span class="hero-tag">
+                    A place to call home
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= SEARCH SECTION ================= -->
+
+        <section class="home-search-section">
+
+            <form class="home-search" id="homeSearch" autocomplete="off">
+
+                <!-- University selection -->
+
+                <label>
+
+                    <span>University</span>
+
+                    <select id="universitySelect">
+
+                        <option value="">Select your university</option>
+
+                        <option>Limkokwing University Of Creative Technology</option>
+                        <option>FBC</option>
+                        <option>Ipam</option>
+                        <option>UNITECH</option>
+                        <option>EBK</option>
+                        <option>Sky Version</option>
+                        <option>CODE</option>
+                        <option>Imatt College</option>
+
+                    </select>
+
+                </label>
+
+
+                <!-- Location and property search -->
+
+                <label class="location-field">
+
+                    <span>Search by location or property</span>
+
+                    <input
+                        id="homeLocation"
+                        type="search"
+                        list="locationSuggestions"
+                        placeholder="Try Lumley, Aberdeen, Green View..."
+                        autocomplete="off"
+                    >
+
+                    <!-- Suggested locations -->
+
+                    <datalist id="locationSuggestions">
+
+                        <option value="Lumley">
+                        <option value="Aberdeen">
+                        <option value="Wilberforce">
+                        <option value="Hill Station">
+                        <option value="Congo Cross">
+                        <option value="Brookfields">
+                        <option value="Murray Town">
+                        <option value="Wilkinson Road">
+                        <option value="Tengbeh Town">
+                        <option value="Kissy">
+                        <option value="Waterloo">
+                        <option value="Green View">
+                        <option value="New Hope Residence">
+
+                    </datalist>
+
+                    <small class="suggestion-hint">
+                        Suggestions include Freetown neighbourhoods
+                        and listed properties.
+                    </small>
+
+                </label>
+
+
+                <!-- Search button -->
+
+                <button class="search-button" type="submit">
+                    Search
+                </button>
+
+            </form>
+
+
+            <!-- Search results message -->
+
+            <div
+                class="search-feedback"
+                id="homeSearchFeedback"
+                aria-live="polite">
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= POPULAR ACCOMMODATIONS ================= -->
+
+        <section class="section popular-section" id="homeResults">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="eyebrow">
+                        FIND A PLACE THAT FITS
+                    </p>
+
+                    <h2 id="homeResultsTitle">
+                        Popular Accommodations
+                    </h2>
+
+                    <p class="section-subtitle">
+                        Your home, at our place.
+                    </p>
+
+                </div>
+
+                <a class="text-link" href="accommodation.html">
+                    View all properties →
+                </a>
+
+            </div>
+
+
+            <!-- JavaScript displays accommodation cards here -->
+
+            <div class="property-grid" id="homePropertyGrid"></div>
+
+        </section>
+
+
+
+        <!-- ================= FIND ON MAP ================= -->
+
+        <section class="map-section">
+
+            <h2>Find on Map</h2>
+
+            <div class="map-panel">
+
+                <div class="map-copy">
+
+                    <span class="map-pin">⌖</span>
+
+                    <h3>Explore Freetown neighbourhoods</h3>
+
+                    <p>
+                        Search areas around your university and compare
+                        accommodation locations before making a decision.
+                    </p>
+
+                    <a
+                        class="button button-dark"
+                        href="https://www.openstreetmap.org/search?query=Freetown%2C%20Sierra%20Leone"
+                        target="_blank"
+                        rel="noopener">
+
+                        Open map
+
+                    </a>
+
+                </div>
+
+
+                <!-- Map location labels -->
+
+                <div class="map-art">
+
+                    <span class="map-label label-a">Lumley</span>
+                    <span class="map-label label-b">Congo Cross</span>
+                    <span class="map-label label-c">Wilberforce</span>
+                    <span class="map-label label-d">Aberdeen</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+
+
+        <!-- Student support links -->
+
+        <div class="footer-column">
+
+            <h3>Student Support</h3>
+
+            <a href="contact.html">FAQs</a>
+            <a href="contact.html">Help Center</a>
+            <a href="contact.html">Safety Information</a>
+            <a href="contact.html">Terms &amp; Conditions</a>
+            <a href="contact.html">Privacy Policy</a>
+
+        </div>
+
+
+
+        <!-- Contact information -->
+
+        <div class="footer-column footer-contact">
+
+            <h3>Contact</h3>
+
+            <p>
+                <b>Phone</b><br>
+                <a href="tel:+23272114222">+232 72 114 222</a>
+            </p>
+
+            <p>
+                <b>Email</b><br>
+                <a href="mailto:denisoncombey299@gmail.com">
+                    denisoncombey299@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <b>Address</b><br>
+                16a Die Lane, Freetown
+            </p>
+
+        </div>
+
+
+        <!-- Copyright -->
+
+        <p class="copyright">
+            © 2026 CampNest. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
